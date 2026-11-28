@@ -22,20 +22,6 @@ platform  : ctf.hexnova.space
 philosophy: "study how systems break, so I can build ones that don't"
 ```
 
-## // changelog
-
-**🟢 v.current — active**
-
-- building out `ctf.hexnova.space` — challenge catalog, infra hardening, platform security
-- designing challenges across **web · crypto · rev · stego · forensics · OSINT**
-- running full VAPT engagements against my own platform before players ever touch it
-
-**🟣 v.earlier**
-
-- **La Casa de Papel** — Flask/Jinja2 SSTI chain to RCE, heist-themed
-- **Ghost Redirect** — data hidden in raw HTTP 302 bodies, masked via `history.replaceState()`
-- **Operation Black Vault** — multi-stage spy-themed CTF, hard difficulty
-
 **⚪ v.foundation**
 
 - networking fundamentals, Linux internals, Kali Linux workflows
